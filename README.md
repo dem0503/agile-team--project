@@ -9,5 +9,6 @@ this project is developed as part of an agile practical assignment to understand
   - GitHub
   - Agile board
   - markdown
-    ## branching strategy
+## branching strategy
     main:stable code
+# process done
